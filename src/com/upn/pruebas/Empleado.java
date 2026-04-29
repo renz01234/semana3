@@ -5,7 +5,7 @@ public class Empleado {
 	private String codigo;
 	private String nombre;
 	private String apellido;
-	private double sueldo;
+	private double salario;
 	private int edad;
 
 	private static int contador;
@@ -59,16 +59,16 @@ public class Empleado {
 		
 	}
 
-	public double getSueldo() {
-		return sueldo;
+	public double getsalario() {
+		return salario;
 	}
 
 	public void setSueldo(double sueldo) {
 		
 		if(sueldo < 0) {
-			this.sueldo = 0;
+			this.salario = 0;
 		}else {
-			this.sueldo = sueldo;
+			this.salario = sueldo;
 		}
 		
 	}
@@ -96,7 +96,7 @@ public class Empleado {
 	// ToString
 	@Override
 	public String toString() {
-		return "Empleado [codigo=" + codigo + ", nombre=" + nombre + ", apellido=" + apellido + ", sueldo=" + sueldo
+		return "Empleado [codigo=" + codigo + ", nombre=" + nombre + ", apellido=" + apellido + ", sueldo=" + salario
 				+ ", edad=" + edad + "]";
 	}
 

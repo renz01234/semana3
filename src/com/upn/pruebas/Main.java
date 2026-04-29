@@ -55,10 +55,10 @@ public class Main {
 				mayor = lista.get(i);
 				menor = lista.get(i);
 			}else {
-				if(lista.get(i).getSueldo() > mayor.getSueldo()) {
+				if(lista.get(i).getsalario() > mayor.getsalario()) {
 					mayor = lista.get(i);
 				}
-				if(lista.get(i).getSueldo() < menor.getSueldo()) {
+				if(lista.get(i).getsalario() < menor.getsalario()) {
 					menor = lista.get(i);
 				}				
 			}
@@ -72,7 +72,7 @@ public class Main {
 			System.out.println("* Codigo: "+e.getCodigo());
 			System.out.println("* Nombre: "+e.getNombre());
 			System.out.println("* Apellido: "+e.getApellido());
-			System.out.println("* Sueldo: "+e.getSueldo());
+			System.out.println("* Sueldo: "+e.getsalario());
 			System.out.println("* Edad: "+e.getEdad());
 			cont++;
 		}
@@ -80,11 +80,11 @@ public class Main {
 		
 		System.out.println("El mayor es");
 		System.out.println("* nombre: "+mayor.getNombre());
-		System.out.println("* sueldo: "+mayor.getSueldo());
+		System.out.println("* sueldo: "+mayor.getsalario());
 		
 		System.out.println("El menor es");
 		System.out.println("* nombre: "+menor.getNombre());
-		System.out.println("* sueldo: "+menor.getSueldo());
+		System.out.println("* sueldo: "+menor.getsalario());
 		
 	}
 
